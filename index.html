@@ -15,24 +15,24 @@
     <h1>Daily Health Tracker</h1>
 
     <div class="section-title">Food Calories:</div>
-    <div class="value">0</div>
-    <a class="btn">+100 Calories</a>
+    <div class="value" id="fdCounter">0</div>
+    <a class="btn" onclick="foodIncrement()">+100 Calories</a>
 
     <div class="section-title">Water Cups:</div>
-    <div class="value">0</div>
-    <a class="btn">+1 Cup</a>
+    <div class="value" id="wcCounter">0</div>
+    <a class="btn" onclick="waterCupIncrement()">+1 Cup</a>
 
     <div class="section-title">Exercise Minutes:</div>
-    <div class="value">0</div>
-    <a class="btn">+10 Min</a>
-    <a class="btn">-10 Min</a>
+    <div class="value" id="exmCounter">0</div>
+    <a class="btn" onclick="exerciseMinIncrement()">+10 Min</a>
+    <a class="btn" onclick="exerciseMinDecrement()">-10 Min</a>
 
     <hr>
 
     <div class="section-title">Total Health Score:</div>
-    <div class="value">0</div>
+    <div class="value" id="totalCounters">0</div>
 
-    <a class="btn btn-red">RESET ALL</a>
+    <a class="btn btn-red" onclick="resetAll()">RESET ALL</a>
 
 </div>
 <script src="Js/script.js"></script>
