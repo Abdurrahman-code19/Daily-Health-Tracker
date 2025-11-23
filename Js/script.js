@@ -46,6 +46,10 @@ function resetAll() {
     fdCount = 0;
     wcCount = 0;
     exmcount = 0;
+
+    fd.innerText = 0;
+    wc.innerText = 0;
+    exm.innerText = 0;
     updateTotal();
 }
 
